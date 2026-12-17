@@ -9,7 +9,7 @@ Proyectos en **Scala**, con programas independientes ejecutados mediante `scala`
 | Módulo | Descripción |
 | ------ | ----------- |
 | [`core/foundations/`](core/foundations/) | **Fase 0 — Fundamentos**: `helloworld`, `hellouser`, `unit_test/calculator`, `numbers` |
-| [`core/algorithms/`](core/algorithms/) | **Fase 1 — Algoritmos Puros**: `naive_sort`, `data_structures_basics`, `data_structures_advanced` |
+| [`core/algorithms/`](core/algorithms/) | **Fase 1 — Algoritmos Puros**: `naive_sort`, `data_structures_basics`, `data_structures_advanced`, `efficient_sort` |
 
 ---
 
@@ -45,6 +45,10 @@ sbt test
 
 # Data Structures Advanced tests
 cd ../data_structures_advanced
+sbt test
+
+# Efficient Sort tests
+cd ../efficient_sort
 sbt test
 ```
 
